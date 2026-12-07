@@ -1,76 +1,77 @@
 {
  "version": 1,
- "date": "2026-12-04",
- "equity": 47303.88,
+ "date": "2026-12-07",
+ "equity": 47300.11,
  "positions": {},
  "today": {
   "trades": [
    {
-    "symbol": "HCLTECH",
-    "strategy": "vwap_reclaim",
-    "qty": 13,
-    "entry_price": 1427.7,
-    "exit_price": 1439.9,
-    "entry_ts": "2026-12-04T10:05:00+05:30",
-    "exit_ts": "2026-12-04T15:17:15.913397+05:30",
+    "symbol": "TITAN",
+    "strategy": "orb",
+    "qty": 2,
+    "entry_price": 4659.3,
+    "exit_price": 4644.7,
+    "entry_ts": "2026-12-07T09:30:00+05:30",
+    "exit_ts": "2026-12-07T15:17:17.314851+05:30",
     "exit_reason": "square-off",
-    "gross_pnl": 158.6,
-    "charges": 50.62,
-    "net_pnl": 107.98,
-    "planned_risk": 232.18,
-    "r_multiple": 0.465
+    "gross_pnl": -29.2,
+    "charges": 25.26,
+    "net_pnl": -54.46,
+    "planned_risk": 160.6,
+    "r_multiple": -0.339
    },
    {
-    "symbol": "AXISBANK",
-    "strategy": "vwap_reclaim",
-    "qty": 6,
-    "entry_price": 1440.9,
-    "exit_price": 1447.1,
-    "entry_ts": "2026-12-04T10:05:00+05:30",
-    "exit_ts": "2026-12-04T15:17:15.913397+05:30",
+    "symbol": "INFY",
+    "strategy": "orb",
+    "qty": 13,
+    "entry_price": 1212.05,
+    "exit_price": 1219.25,
+    "entry_ts": "2026-12-07T09:40:00+05:30",
+    "exit_ts": "2026-12-07T15:17:17.314851+05:30",
     "exit_reason": "square-off",
-    "gross_pnl": 37.2,
-    "charges": 23.53,
-    "net_pnl": 13.67,
-    "planned_risk": 229.62,
-    "r_multiple": 0.06
+    "gross_pnl": 93.6,
+    "charges": 42.91,
+    "net_pnl": 50.69,
+    "planned_risk": 224.46,
+    "r_multiple": 0.226
    }
   ],
-  "realised": 121.65,
+  "realised": -3.77,
   "entries": 2,
   "symbols": [
-   "HCLTECH",
-   "AXISBANK"
+   "TITAN",
+   "INFY"
   ],
   "seen": [
-   "HDFCBANK|orb",
+   "TITAN|orb",
    "ICICIBANK|orb",
-   "INFY|vwap_reclaim",
-   "TCS|orb",
-   "TCS|vwap_reclaim",
-   "SBIN|orb",
-   "AXISBANK|vwap_reclaim",
-   "KOTAKBANK|orb",
+   "NTPC|orb",
+   "INFY|orb",
+   "SUNPHARMA|orb",
+   "POWERGRID|orb",
+   "HINDUNILVR|orb",
    "HCLTECH|orb",
-   "HCLTECH|vwap_reclaim",
-   "HDFCBANK|vwap_reclaim",
-   "SBIN|vwap_reclaim",
-   "KOTAKBANK|vwap_reclaim",
-   "WIPRO|vwap_reclaim",
-   "ITC|vwap_reclaim",
-   "HINDUNILVR|vwap_reclaim",
-   "BHARTIARTL|vwap_reclaim",
+   "TATASTEEL|vwap_reclaim",
+   "M&M|vwap_reclaim",
    "RELIANCE|orb",
-   "RELIANCE|vwap_reclaim",
+   "TCS|orb",
+   "HCLTECH|vwap_reclaim",
+   "WIPRO|vwap_reclaim",
+   "HINDUNILVR|vwap_reclaim",
+   "NTPC|vwap_reclaim",
+   "SBIN|vwap_reclaim",
+   "TATASTEEL|orb",
    "WIPRO|orb",
-   "TATASTEEL|orb"
+   "BAJFINANCE|orb",
+   "ULTRACEMCO|vwap_reclaim",
+   "AXISBANK|vwap_reclaim"
   ],
   "events": [
    {
     "time": "09:32",
     "kind": "START",
     "symbol": "*",
-    "msg": "engine live, equity 47182.23"
+    "msg": "engine live, equity 47303.88"
    },
    {
     "time": "09:32",
@@ -79,353 +80,519 @@
     "msg": "index below its open: longs paused"
    },
    {
-    "time": "10:02",
-    "kind": "INFO",
-    "symbol": "^NSEI",
-    "msg": "index below its open: longs paused"
-   },
-   {
-    "time": "10:12",
-    "kind": "EXPIRED",
-    "symbol": "TCS",
-    "msg": "orb signal from 09:45 is 4 bars old"
-   },
-   {
-    "time": "10:12",
-    "kind": "EXPIRED",
-    "symbol": "HCLTECH",
-    "msg": "orb signal from 09:35 is 6 bars old"
-   },
-   {
-    "time": "10:12",
+    "time": "09:37",
     "kind": "ENTRY",
-    "symbol": "HCLTECH",
-    "msg": "vwap_reclaim: buy 13 @ 1427.70, stop 1414.50, target 1463.70, risk 232.18, RS +2.36% (reclaimed VWAP 1420.65, day open 1393.90)",
+    "symbol": "TITAN",
+    "msg": "orb: buy 2 @ 4659.30, stop 4594.30, target 4843.10, risk 160.60, RS +1.27% (closed 4656.50 above range 4555.30-4633.40 (1.71% wide))",
     "data": {
      "signal": {
-      "entry": 1426.8,
-      "stop": 1414.5,
-      "target": 1463.7,
-      "bar": "10:05"
+      "entry": 4656.5,
+      "stop": 4594.3,
+      "target": 4843.1,
+      "bar": "09:30"
      },
-     "fill": 1427.7,
-     "entry_ts": "2026-12-04T10:05:00+05:30",
-     "qty": 13,
-     "position_value": 18559.53,
-     "loss_at_stop": 232.18,
-     "charges_at_stop": 50.12,
-     "net_reward_at_target": 417.5,
-     "net_rr": 1.8,
-     "cost_to_risk_pct": 21.2,
+     "fill": 4659.3,
+     "entry_ts": "2026-12-07T09:30:00+05:30",
+     "qty": 2,
+     "position_value": 9318.59,
+     "loss_at_stop": 160.6,
+     "charges_at_stop": 25.1,
+     "net_reward_at_target": 341.77,
+     "net_rr": 2.13,
+     "cost_to_risk_pct": 10.6,
      "limited_by": "max loss per trade (after costs)"
     }
    },
    {
-    "time": "10:12",
-    "kind": "ENTRY",
-    "symbol": "AXISBANK",
-    "msg": "vwap_reclaim: buy 6 @ 1440.90, stop 1407.30, target 1538.10, risk 229.62, RS +1.96% (reclaimed VWAP 1417.54, day open 1412.30)",
+    "time": "09:42",
+    "kind": "BLOCK",
+    "symbol": "NTPC",
+    "msg": "orb: net reward:risk 1.26 below 1.50",
     "data": {
      "signal": {
-      "entry": 1440.0,
-      "stop": 1407.3,
-      "target": 1538.1,
-      "bar": "10:05"
+      "entry": 323.05,
+      "stop": 321.8,
+      "target": 326.8,
+      "bar": "09:35"
      },
-     "fill": 1440.9,
-     "entry_ts": "2026-12-04T10:05:00+05:30",
+     "qty": 87,
+     "position_value": 28122.21,
+     "loss_at_stop": 199.55,
+     "charges_at_stop": 57.14,
+     "net_reward_at_target": 252.12,
+     "net_rr": 1.26,
+     "cost_to_risk_pct": 24.2,
+     "limited_by": "position cap / cash"
+    }
+   },
+   {
+    "time": "09:42",
+    "kind": "BLOCK",
+    "symbol": "ICICIBANK",
+    "msg": "orb: net reward:risk 0.91 below 1.50",
+    "data": {
+     "signal": {
+      "entry": 1659.4,
+      "stop": 1655.0,
+      "target": 1672.6,
+      "bar": "09:35"
+     },
+     "qty": 17,
+     "position_value": 28226.73,
+     "loss_at_stop": 165.79,
+     "charges_at_stop": 57.18,
+     "net_reward_at_target": 150.2,
+     "net_rr": 0.91,
+     "cost_to_risk_pct": 24.2,
+     "limited_by": "position cap / cash"
+    }
+   },
+   {
+    "time": "09:47",
+    "kind": "ENTRY",
+    "symbol": "INFY",
+    "msg": "orb: buy 13 @ 1212.05, stop 1198.75, target 1248.95, risk 224.46, RS +1.77% (closed 1211.30 above range 1188.00-1209.50 (1.81% wide))",
+    "data": {
+     "signal": {
+      "entry": 1211.3,
+      "stop": 1198.75,
+      "target": 1248.95,
+      "bar": "09:40"
+     },
+     "fill": 1212.05,
+     "entry_ts": "2026-12-07T09:40:00+05:30",
+     "qty": 13,
+     "position_value": 15756.35,
+     "loss_at_stop": 224.46,
+     "charges_at_stop": 42.51,
+     "net_reward_at_target": 436.52,
+     "net_rr": 1.94,
+     "cost_to_risk_pct": 18.0,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "09:47",
+    "kind": "BLOCK",
+    "symbol": "SUNPHARMA",
+    "msg": "orb: max open positions (2) reached",
+    "data": {
+     "signal": {
+      "entry": 1908.9,
+      "stop": 1896.45,
+      "target": 1946.25,
+      "bar": "09:40"
+     },
+     "qty": 4,
+     "position_value": 7640.18,
+     "loss_at_stop": 79.59,
+     "charges_at_stop": 20.66,
+     "net_reward_at_target": 123.87,
+     "net_rr": 1.56,
+     "cost_to_risk_pct": 23.5,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "09:47",
+    "kind": "BLOCK",
+    "symbol": "POWERGRID",
+    "msg": "orb: max open positions (2) reached; net reward:risk 1.14 below 1.50; charges are 33% of the risk budget (max 25%)",
+    "data": {
+     "signal": {
+      "entry": 263.2,
+      "stop": 262.1,
+      "target": 266.5,
+      "bar": "09:40"
+     },
+     "qty": 41,
+     "position_value": 10797.67,
+     "loss_at_stop": 87.25,
+     "charges_at_stop": 29.23,
+     "net_reward_at_target": 99.33,
+     "net_rr": 1.14,
+     "cost_to_risk_pct": 33.2,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "09:57",
+    "kind": "BLOCK",
+    "symbol": "HINDUNILVR",
+    "msg": "orb: max open positions (2) reached; net reward:risk 0.94 below 1.50; charges are 34% of the risk budget (max 25%)",
+    "data": {
+     "signal": {
+      "entry": 2218.3,
+      "stop": 2210.75,
+      "target": 2240.95,
+      "bar": "09:50"
+     },
+     "qty": 5,
+     "position_value": 11098.15,
+     "loss_at_stop": 81.09,
+     "charges_at_stop": 30.05,
+     "net_reward_at_target": 76.31,
+     "net_rr": 0.94,
+     "cost_to_risk_pct": 34.2,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "10:07",
+    "kind": "INFO",
+    "symbol": "^NSEI",
+    "msg": "index below its open: longs paused"
+   },
+   {
+    "time": "10:27",
+    "kind": "EXPIRED",
+    "symbol": "HCLTECH",
+    "msg": "orb signal from 10:00 is 4 bars old"
+   },
+   {
+    "time": "10:27",
+    "kind": "BLOCK",
+    "symbol": "TATASTEEL",
+    "msg": "vwap_reclaim: max open positions (2) reached; net reward:risk 0.64 below 1.50; charges are 42% of the risk budget (max 25%)",
+    "data": {
+     "signal": {
+      "entry": 161.9,
+      "stop": 161.5,
+      "target": 163.1,
+      "bar": "10:20"
+     },
+     "qty": 85,
+     "position_value": 13769.76,
+     "loss_at_stop": 87.8,
+     "charges_at_stop": 37.31,
+     "net_reward_at_target": 56.22,
+     "net_rr": 0.64,
+     "cost_to_risk_pct": 42.4,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "10:32",
+    "kind": "BLOCK",
+    "symbol": "M&M",
+    "msg": "vwap_reclaim: max open positions (2) reached",
+    "data": {
+     "signal": {
+      "entry": 3374.0,
+      "stop": 3352.0,
+      "target": 3440.0,
+      "bar": "10:25"
+     },
+     "qty": 2,
+     "position_value": 6752.05,
+     "loss_at_stop": 70.32,
+     "charges_at_stop": 18.25,
+     "net_reward_at_target": 109.43,
+     "net_rr": 1.56,
+     "cost_to_risk_pct": 20.7,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "10:42",
+    "kind": "BLOCK",
+    "symbol": "RELIANCE",
+    "msg": "orb: max open positions (2) reached; net reward:risk 1.48 below 1.50",
+    "data": {
+     "signal": {
+      "entry": 1340.1,
+      "stop": 1332.1,
+      "target": 1364.1,
+      "bar": "10:35"
+     },
      "qty": 6,
-     "position_value": 8645.18,
-     "loss_at_stop": 229.62,
-     "charges_at_stop": 23.17,
-     "net_reward_at_target": 559.09,
-     "net_rr": 2.43,
-     "cost_to_risk_pct": 9.8,
+     "position_value": 8045.42,
+     "loss_at_stop": 79.38,
+     "charges_at_stop": 21.76,
+     "net_reward_at_target": 117.13,
+     "net_rr": 1.48,
+     "cost_to_risk_pct": 24.7,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "11:02",
+    "kind": "EXPIRED",
+    "symbol": "HCLTECH",
+    "msg": "vwap_reclaim: price moved 0.39% past the signal"
+   },
+   {
+    "time": "11:02",
+    "kind": "BLOCK",
+    "symbol": "TCS",
+    "msg": "orb: max open positions (2) reached",
+    "data": {
+     "signal": {
+      "entry": 2631.4,
+      "stop": 2598.3,
+      "target": 2728.7,
+      "bar": "10:55"
+     },
+     "qty": 2,
+     "position_value": 5265.96,
+     "loss_at_stop": 86.67,
+     "charges_at_stop": 14.19,
+     "net_reward_at_target": 176.86,
+     "net_rr": 2.04,
+     "cost_to_risk_pct": 16.1,
      "limited_by": "max loss per trade"
     }
    },
    {
-    "time": "10:12",
-    "kind": "BLOCK",
-    "symbol": "KOTAKBANK",
-    "msg": "orb: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 525.8,
-      "stop": 518.95,
-      "target": 546.35,
-      "bar": "10:05"
-     }
-    }
-   },
-   {
-    "time": "10:12",
-    "kind": "BLOCK",
-    "symbol": "INFY",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 1174.0,
-      "stop": 1167.0,
-      "target": 1195.0,
-      "bar": "10:05"
-     }
-    }
-   },
-   {
-    "time": "10:12",
-    "kind": "BLOCK",
-    "symbol": "HDFCBANK",
-    "msg": "orb: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 866.4,
-      "stop": 852.3,
-      "target": 908.7,
-      "bar": "10:05"
-     }
-    }
-   },
-   {
-    "time": "10:12",
-    "kind": "BLOCK",
-    "symbol": "TCS",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 2544.2,
-      "stop": 2525.0,
-      "target": 2601.8,
-      "bar": "10:05"
-     }
-    }
-   },
-   {
-    "time": "10:12",
-    "kind": "BLOCK",
-    "symbol": "ICICIBANK",
-    "msg": "orb: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 1655.8,
-      "stop": 1637.9,
-      "target": 1709.5,
-      "bar": "10:05"
-     }
-    }
-   },
-   {
-    "time": "10:12",
-    "kind": "BLOCK",
-    "symbol": "SBIN",
-    "msg": "orb: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 1119.1,
-      "stop": 1113.95,
-      "target": 1134.55,
-      "bar": "10:05"
-     }
-    }
-   },
-   {
-    "time": "10:22",
-    "kind": "EXPIRED",
-    "symbol": "SBIN",
-    "msg": "vwap_reclaim: price moved 0.33% past the signal"
-   },
-   {
-    "time": "10:22",
-    "kind": "EXPIRED",
-    "symbol": "KOTAKBANK",
-    "msg": "vwap_reclaim: price moved 0.94% past the signal"
-   },
-   {
-    "time": "10:22",
+    "time": "11:02",
     "kind": "BLOCK",
     "symbol": "WIPRO",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
+    "msg": "vwap_reclaim: max open positions (2) reached; net reward:risk 0.97 below 1.50; charges are 30% of the risk budget (max 25%)",
     "data": {
      "signal": {
-      "entry": 193.45,
-      "stop": 191.85,
-      "target": 196.25,
-      "bar": "10:15"
-     }
+      "entry": 199.95,
+      "stop": 198.95,
+      "target": 202.35,
+      "bar": "10:55"
+     },
+     "qty": 49,
+     "position_value": 9803.43,
+     "loss_at_stop": 87.26,
+     "charges_at_stop": 26.53,
+     "net_reward_at_target": 84.94,
+     "net_rr": 0.97,
+     "cost_to_risk_pct": 30.2,
+     "limited_by": "max loss per trade (after costs)"
     }
    },
    {
-    "time": "10:22",
-    "kind": "BLOCK",
-    "symbol": "HDFCBANK",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 864.4,
-      "stop": 846.2,
-      "target": 927.0,
-      "bar": "10:15"
-     }
-    }
-   },
-   {
-    "time": "10:32",
+    "time": "11:07",
     "kind": "BLOCK",
     "symbol": "HINDUNILVR",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
+    "msg": "vwap_reclaim: max open positions (2) reached; net reward:risk 0.85 below 1.50; charges are 34% of the risk budget (max 25%)",
     "data": {
      "signal": {
-      "entry": 2194.7,
-      "stop": 2179.5,
-      "target": 2240.3,
-      "bar": "10:25"
-     }
+      "entry": 2219.7,
+      "stop": 2212.8,
+      "target": 2240.4,
+      "bar": "11:00"
+     },
+     "qty": 5,
+     "position_value": 11105.16,
+     "loss_at_stop": 77.88,
+     "charges_at_stop": 30.08,
+     "net_reward_at_target": 66.55,
+     "net_rr": 0.85,
+     "cost_to_risk_pct": 34.2,
+     "limited_by": "max loss per trade (after costs)"
     }
    },
    {
-    "time": "10:32",
+    "time": "11:07",
     "kind": "BLOCK",
-    "symbol": "ITC",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
+    "symbol": "NTPC",
+    "msg": "vwap_reclaim: max open positions (2) reached; net reward:risk 0.94 below 1.50; charges are 37% of the risk budget (max 25%)",
     "data": {
      "signal": {
-      "entry": 300.15,
-      "stop": 298.5,
-      "target": 305.1,
-      "bar": "10:25"
-     }
+      "entry": 321.95,
+      "stop": 320.85,
+      "target": 325.25,
+      "bar": "11:00"
+     },
+     "qty": 37,
+     "position_value": 11919.3,
+     "loss_at_stop": 87.25,
+     "charges_at_stop": 32.28,
+     "net_reward_at_target": 82.42,
+     "net_rr": 0.94,
+     "cost_to_risk_pct": 36.7,
+     "limited_by": "max loss per trade (after costs)"
     }
    },
    {
-    "time": "10:37",
-    "kind": "BLOCK",
-    "symbol": "BHARTIARTL",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 2056.2,
-      "stop": 2048.35,
-      "target": 2079.75,
-      "bar": "10:30"
-     }
-    }
-   },
-   {
-    "time": "10:47",
-    "kind": "BLOCK",
-    "symbol": "RELIANCE",
-    "msg": "orb: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 1340.4,
-      "stop": 1330.0,
-      "target": 1371.6,
-      "bar": "10:40"
-     }
-    }
-   },
-   {
-    "time": "12:52",
-    "kind": "INFO",
-    "symbol": "^NSEI",
-    "msg": "index below its open: longs paused"
-   },
-   {
-    "time": "13:07",
-    "kind": "INFO",
-    "symbol": "^NSEI",
-    "msg": "index below its open: longs paused"
-   },
-   {
-    "time": "13:17",
-    "kind": "BLOCK",
-    "symbol": "RELIANCE",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 1335.7,
-      "stop": 1332.4,
-      "target": 1345.6,
-      "bar": "13:10"
-     }
-    }
-   },
-   {
-    "time": "13:47",
-    "kind": "BLOCK",
-    "symbol": "WIPRO",
-    "msg": "orb: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 193.8,
-      "stop": 192.6,
-      "target": 197.4,
-      "bar": "13:40"
-     }
-    }
-   },
-   {
-    "time": "14:42",
+    "time": "11:12",
     "kind": "BLOCK",
     "symbol": "TATASTEEL",
-    "msg": "orb: max open positions (2) reached; size is zero: stop too far for the risk budget",
+    "msg": "orb: max open positions (2) reached; net reward:risk 1.46 below 1.50; charges are 27% of the risk budget (max 25%)",
     "data": {
      "signal": {
-      "entry": 160.9,
-      "stop": 160.15,
-      "target": 163.15,
-      "bar": "14:35"
+      "entry": 162.4,
+      "stop": 161.45,
+      "target": 165.25,
+      "bar": "11:05"
+     },
+     "qty": 55,
+     "position_value": 8937.36,
+     "loss_at_stop": 87.11,
+     "charges_at_stop": 24.17,
+     "net_reward_at_target": 126.9,
+     "net_rr": 1.46,
+     "cost_to_risk_pct": 27.5,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "11:12",
+    "kind": "BLOCK",
+    "symbol": "SBIN",
+    "msg": "vwap_reclaim: max open positions (2) reached; net reward:risk 1.06 below 1.50; charges are 35% of the risk budget (max 25%)",
+    "data": {
+     "signal": {
+      "entry": 1125.4,
+      "stop": 1121.05,
+      "target": 1138.45,
+      "bar": "11:05"
+     },
+     "qty": 10,
+     "position_value": 11260.75,
+     "loss_at_stop": 87.47,
+     "charges_at_stop": 30.49,
+     "net_reward_at_target": 93.0,
+     "net_rr": 1.06,
+     "cost_to_risk_pct": 34.7,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "11:37",
+    "kind": "BLOCK",
+    "symbol": "WIPRO",
+    "msg": "orb: max open positions (2) reached; position 4841 below the minimum 5000",
+    "data": {
+     "signal": {
+      "entry": 201.6,
+      "stop": 198.75,
+      "target": 210.15,
+      "bar": "11:30"
+     },
+     "qty": 24,
+     "position_value": 4841.3,
+     "loss_at_stop": 87.67,
+     "charges_at_stop": 13.5,
+     "net_reward_at_target": 188.67,
+     "net_rr": 2.15,
+     "cost_to_risk_pct": 15.3,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "12:07",
+    "kind": "INFO",
+    "symbol": "^NSEI",
+    "msg": "index below its open: longs paused"
+   },
+   {
+    "time": "12:37",
+    "kind": "BLOCK",
+    "symbol": "BAJFINANCE",
+    "msg": "orb: max open positions (2) reached",
+    "data": {
+     "signal": {
+      "entry": 1078.7,
+      "stop": 1067.0,
+      "target": 1113.8,
+      "bar": "12:30"
+     },
+     "qty": 5,
+     "position_value": 5396.74,
+     "loss_at_stop": 79.5,
+     "charges_at_stop": 14.56,
+     "net_reward_at_target": 157.36,
+     "net_rr": 1.98,
+     "cost_to_risk_pct": 16.5,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "12:47",
+    "kind": "BLOCK",
+    "symbol": "ULTRACEMCO",
+    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
+    "data": {
+     "signal": {
+      "entry": 11933.0,
+      "stop": 11884.0,
+      "target": 12080.0,
+      "bar": "12:40"
      }
     }
    },
    {
+    "time": "13:37",
+    "kind": "BLOCK",
+    "symbol": "AXISBANK",
+    "msg": "vwap_reclaim: max open positions (2) reached; net reward:risk 0.68 below 1.50; charges are 40% of the risk budget (max 25%)",
+    "data": {
+     "signal": {
+      "entry": 1437.0,
+      "stop": 1433.3,
+      "target": 1448.1,
+      "bar": "13:30"
+     },
+     "qty": 9,
+     "position_value": 12940.76,
+     "loss_at_stop": 83.86,
+     "charges_at_stop": 35.06,
+     "net_reward_at_target": 56.87,
+     "net_rr": 0.68,
+     "cost_to_risk_pct": 39.9,
+     "limited_by": "max loss per trade (after costs)"
+    }
+   },
+   {
+    "time": "14:27",
+    "kind": "INFO",
+    "symbol": "^NSEI",
+    "msg": "index below its open: longs paused"
+   },
+   {
     "time": "15:17",
     "kind": "EXIT",
-    "symbol": "HCLTECH",
-    "msg": "square-off 13 @ 1439.90, net +107.98 (+0.47R, charges 50.62)",
+    "symbol": "TITAN",
+    "msg": "square-off 2 @ 4644.70, net -54.46 (-0.34R, charges 25.26)",
     "data": {
      "trade": {
-      "symbol": "HCLTECH",
-      "strategy": "vwap_reclaim",
-      "qty": 13,
-      "entry_price": 1427.7,
-      "exit_price": 1439.9,
-      "entry_ts": "2026-12-04T10:05:00+05:30",
-      "exit_ts": "2026-12-04T15:17:15.913397+05:30",
+      "symbol": "TITAN",
+      "strategy": "orb",
+      "qty": 2,
+      "entry_price": 4659.3,
+      "exit_price": 4644.7,
+      "entry_ts": "2026-12-07T09:30:00+05:30",
+      "exit_ts": "2026-12-07T15:17:17.314851+05:30",
       "exit_reason": "square-off",
-      "gross_pnl": 158.6,
-      "charges": 50.62,
-      "net_pnl": 107.98,
-      "planned_risk": 232.18,
-      "r_multiple": 0.465
+      "gross_pnl": -29.2,
+      "charges": 25.26,
+      "net_pnl": -54.46,
+      "planned_risk": 160.6,
+      "r_multiple": -0.339
      },
-     "stop": 1414.5,
-     "target": 1463.7
+     "stop": 4594.3,
+     "target": 4843.1
     }
    },
    {
     "time": "15:17",
     "kind": "EXIT",
-    "symbol": "AXISBANK",
-    "msg": "square-off 6 @ 1447.10, net +13.67 (+0.06R, charges 23.53)",
+    "symbol": "INFY",
+    "msg": "square-off 13 @ 1219.25, net +50.69 (+0.23R, charges 42.91)",
     "data": {
      "trade": {
-      "symbol": "AXISBANK",
-      "strategy": "vwap_reclaim",
-      "qty": 6,
-      "entry_price": 1440.9,
-      "exit_price": 1447.1,
-      "entry_ts": "2026-12-04T10:05:00+05:30",
-      "exit_ts": "2026-12-04T15:17:15.913397+05:30",
+      "symbol": "INFY",
+      "strategy": "orb",
+      "qty": 13,
+      "entry_price": 1212.05,
+      "exit_price": 1219.25,
+      "entry_ts": "2026-12-07T09:40:00+05:30",
+      "exit_ts": "2026-12-07T15:17:17.314851+05:30",
       "exit_reason": "square-off",
-      "gross_pnl": 37.2,
-      "charges": 23.53,
-      "net_pnl": 13.67,
-      "planned_risk": 229.62,
-      "r_multiple": 0.06
+      "gross_pnl": 93.6,
+      "charges": 42.91,
+      "net_pnl": 50.69,
+      "planned_risk": 224.46,
+      "r_multiple": 0.226
      },
-     "stop": 1407.3,
-     "target": 1538.1
+     "stop": 1198.75,
+     "target": 1248.95
     }
    }
   ],
@@ -434,10 +601,10 @@
    "regime-red:09",
    "regime-red:10",
    "regime-red:12",
-   "regime-red:13"
+   "regime-red:14"
   ],
-  "ticks": 71,
-  "last_tick": "2026-12-04T15:27:16.654298+05:30"
+  "ticks": 72,
+  "last_tick": "2026-12-07T15:27:17.076981+05:30"
  },
  "history": {
   "2026-11-02": {
@@ -527,6 +694,10 @@
   "2026-12-03": {
    "net": 0.0,
    "trades": 0
+  },
+  "2026-12-04": {
+   "net": 121.65,
+   "trades": 2
   }
  }
 }
