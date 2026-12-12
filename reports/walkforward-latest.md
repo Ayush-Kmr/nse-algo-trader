@@ -2,12 +2,12 @@
 
 Train on 30 sessions, pick the best variant by avg R, trade it on the next 10, roll on. Net of costs.
 
-**Verdict: FAILS the gate: out-of-sample expectancy is -69.84 per trade after costs.**
+**Verdict: FAILS the gate: out-of-sample expectancy is -39.58 per trade after costs.**
 
 | test window | picked | train trades | train avg R | test trades | test ₹/trade | test avg R |
 |---|---|---|---|---|---|---|
-| 2026-10-22 to 2026-11-04 | target_2r | 15 | -0.410 | 10 | -83.97 | -0.380 |
-| 2026-11-05 to 2026-11-19 | orb_low_stop | 49 | -0.275 | 16 | -43.47 | -0.209 |
-| 2026-11-20 to 2026-12-04 | baseline | 48 | -0.110 | 12 | -93.21 | -0.449 |
+| 2026-10-29 to 2026-11-12 | orb_low_stop | 46 | -0.371 | 19 | -29.91 | -0.154 |
+| 2026-11-13 to 2026-11-27 | rs_filter | 39 | -0.233 | 12 | -73.76 | -0.326 |
+| 2026-11-30 to 2026-12-11 | rs_filter | 41 | -0.213 | 14 | -23.41 | -0.095 |
 
-All unseen trades: 38, net ₹-2653.78, avg -0.330R.
+All unseen trades: 45, net ₹-1781.22, avg -0.182R.
