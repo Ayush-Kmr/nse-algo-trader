@@ -1,69 +1,57 @@
 {
  "version": 1,
- "date": "2026-12-16",
- "equity": 47011.88,
+ "date": "2026-12-17",
+ "equity": 46874.45,
  "positions": {},
  "today": {
   "trades": [
    {
     "symbol": "SUNPHARMA",
     "strategy": "orb",
-    "qty": 10,
-    "entry_price": 2044.65,
-    "exit_price": 2072.65,
-    "entry_ts": "2026-12-16T10:25:00+05:30",
-    "exit_ts": "2026-12-16T15:17:15.881115+05:30",
+    "qty": 13,
+    "entry_price": 2093.6,
+    "exit_price": 2087.4,
+    "entry_ts": "2026-12-17T14:10:00+05:30",
+    "exit_ts": "2026-12-17T15:17:16.584175+05:30",
     "exit_reason": "square-off",
-    "gross_pnl": 280.0,
-    "charges": 54.54,
-    "net_pnl": 225.46,
-    "planned_risk": 224.34,
-    "r_multiple": 1.005
-   },
-   {
-    "symbol": "NTPC",
-    "strategy": "orb",
-    "qty": 72,
-    "entry_price": 320.2,
-    "exit_price": 318.35,
-    "entry_ts": "2026-12-16T10:35:00+05:30",
-    "exit_ts": "2026-12-16T15:17:15.881115+05:30",
-    "exit_reason": "square-off",
-    "gross_pnl": -133.2,
-    "charges": 55.34,
-    "net_pnl": -188.54,
-    "planned_risk": 234.09,
-    "r_multiple": -0.805
+    "gross_pnl": -80.6,
+    "charges": 56.83,
+    "net_pnl": -137.43,
+    "planned_risk": 231.06,
+    "r_multiple": -0.595
    }
   ],
-  "realised": 36.92,
-  "entries": 2,
+  "realised": -137.43,
+  "entries": 1,
   "symbols": [
-   "SUNPHARMA",
-   "NTPC"
+   "SUNPHARMA"
   ],
   "seen": [
-   "HDFCBANK|vwap_reclaim",
-   "BHARTIARTL|vwap_reclaim",
-   "HINDUNILVR|vwap_reclaim",
-   "MARUTI|vwap_reclaim",
-   "SUNPHARMA|orb",
-   "TATASTEEL|orb",
-   "ULTRACEMCO|orb",
-   "NTPC|orb",
+   "HDFCBANK|orb",
+   "INFY|vwap_reclaim",
    "TCS|vwap_reclaim",
-   "LT|orb",
-   "ADANIPORTS|vwap_reclaim"
+   "AXISBANK|orb",
+   "KOTAKBANK|orb",
+   "BAJFINANCE|vwap_reclaim",
+   "SUNPHARMA|vwap_reclaim",
+   "ULTRACEMCO|vwap_reclaim",
+   "NTPC|orb",
+   "POWERGRID|orb",
+   "HCLTECH|vwap_reclaim",
+   "WIPRO|vwap_reclaim",
+   "BHARTIARTL|orb",
+   "NTPC|vwap_reclaim",
+   "SUNPHARMA|orb"
   ],
   "events": [
    {
     "time": "09:32",
     "kind": "START",
     "symbol": "*",
-    "msg": "engine live, equity 46974.96"
+    "msg": "engine live, equity 47011.88"
    },
    {
-    "time": "09:42",
+    "time": "09:32",
     "kind": "INFO",
     "symbol": "^NSEI",
     "msg": "index below its open: longs paused"
@@ -75,111 +63,91 @@
     "msg": "index below its open: longs paused"
    },
    {
-    "time": "10:32",
+    "time": "10:52",
     "kind": "EXPIRED",
     "symbol": "HDFCBANK",
-    "msg": "vwap_reclaim signal from 10:00 is 5 bars old"
+    "msg": "orb signal from 10:30 is 3 bars old"
    },
    {
-    "time": "10:32",
+    "time": "10:52",
     "kind": "EXPIRED",
-    "symbol": "HINDUNILVR",
-    "msg": "vwap_reclaim signal from 10:00 is 5 bars old"
+    "symbol": "INFY",
+    "msg": "vwap_reclaim signal from 10:00 is 9 bars old"
    },
    {
-    "time": "10:32",
+    "time": "10:52",
     "kind": "EXPIRED",
-    "symbol": "MARUTI",
-    "msg": "vwap_reclaim signal from 10:00 is 5 bars old"
+    "symbol": "TCS",
+    "msg": "vwap_reclaim signal from 10:15 is 6 bars old"
    },
    {
-    "time": "10:32",
+    "time": "10:52",
     "kind": "EXPIRED",
-    "symbol": "TATASTEEL",
-    "msg": "orb signal from 09:50 is 7 bars old"
+    "symbol": "AXISBANK",
+    "msg": "orb signal from 10:00 is 9 bars old"
    },
    {
-    "time": "10:32",
-    "kind": "ENTRY",
+    "time": "10:52",
+    "kind": "EXPIRED",
+    "symbol": "KOTAKBANK",
+    "msg": "orb signal from 09:35 is 14 bars old"
+   },
+   {
+    "time": "10:52",
+    "kind": "EXPIRED",
+    "symbol": "BAJFINANCE",
+    "msg": "vwap_reclaim signal from 10:15 is 6 bars old"
+   },
+   {
+    "time": "10:52",
+    "kind": "EXPIRED",
     "symbol": "SUNPHARMA",
-    "msg": "orb: buy 10 @ 2044.65, stop 2028.85, target 2085.45, risk 224.34, RS +0.45% (closed 2043.00 above range 2021.30-2036.40 (0.75% wide))",
-    "data": {
-     "signal": {
-      "entry": 2043.4,
-      "stop": 2028.85,
-      "target": 2085.45,
-      "bar": "10:25"
-     },
-     "fill": 2044.65,
-     "entry_ts": "2026-12-16T10:25:00+05:30",
-     "qty": 10,
-     "position_value": 20446.26,
-     "loss_at_stop": 224.34,
-     "charges_at_stop": 54.41,
-     "net_reward_at_target": 353.67,
-     "net_rr": 1.58,
-     "cost_to_risk_pct": 23.2,
-     "limited_by": "max loss per trade (after costs)"
-    }
+    "msg": "vwap_reclaim signal from 10:00 is 9 bars old"
    },
    {
-    "time": "10:32",
-    "kind": "BLOCK",
-    "symbol": "BHARTIARTL",
-    "msg": "vwap_reclaim: bad geometry: need stop < entry < target (long only)",
-    "data": {
-     "signal": {
-      "entry": 2007.1,
-      "stop": 2008.4,
-      "target": 2032.4,
-      "bar": "10:25"
-     }
-    }
-   },
-   {
-    "time": "10:42",
-    "kind": "BLOCK",
+    "time": "10:52",
+    "kind": "EXPIRED",
     "symbol": "ULTRACEMCO",
-    "msg": "orb: net reward:risk 1.28 below 1.50",
-    "data": {
-     "signal": {
-      "entry": 12191.0,
-      "stop": 12139.0,
-      "target": 12347.0,
-      "bar": "10:35"
-     },
-     "qty": 2,
-     "position_value": 24396.63,
-     "loss_at_stop": 189.02,
-     "charges_at_stop": 55.82,
-     "net_reward_at_target": 241.43,
-     "net_rr": 1.28,
-     "cost_to_risk_pct": 23.8,
-     "limited_by": "position cap / cash"
-    }
+    "msg": "vwap_reclaim signal from 10:25 is 4 bars old"
    },
    {
-    "time": "10:42",
-    "kind": "ENTRY",
+    "time": "10:52",
+    "kind": "EXPIRED",
+    "symbol": "POWERGRID",
+    "msg": "orb signal from 10:30 is 3 bars old"
+   },
+   {
+    "time": "10:52",
+    "kind": "EXPIRED",
+    "symbol": "HCLTECH",
+    "msg": "vwap_reclaim signal from 10:15 is 6 bars old"
+   },
+   {
+    "time": "10:52",
+    "kind": "EXPIRED",
+    "symbol": "WIPRO",
+    "msg": "vwap_reclaim signal from 10:15 is 6 bars old"
+   },
+   {
+    "time": "10:52",
+    "kind": "BLOCK",
     "symbol": "NTPC",
-    "msg": "orb: buy 72 @ 320.20, stop 317.90, target 326.30, risk 234.09, RS +0.26% (closed 320.00 above range 316.90-318.95 (0.65% wide))",
+    "msg": "orb: net reward:risk 1.31 below 1.50",
     "data": {
      "signal": {
-      "entry": 320.0,
-      "stop": 317.9,
-      "target": 326.3,
-      "bar": "10:35"
+      "entry": 317.75,
+      "stop": 317.05,
+      "target": 320.85,
+      "bar": "10:45"
      },
-     "fill": 320.2,
-     "entry_ts": "2026-12-16T10:35:00+05:30",
-     "qty": 72,
-     "position_value": 23053.82,
-     "loss_at_stop": 234.09,
-     "charges_at_stop": 55.33,
-     "net_reward_at_target": 384.27,
-     "net_rr": 1.64,
-     "cost_to_risk_pct": 23.6,
-     "limited_by": "max loss per trade (after costs)"
+     "qty": 88,
+     "position_value": 27978.78,
+     "loss_at_stop": 152.22,
+     "charges_at_stop": 57.1,
+     "net_reward_at_target": 198.82,
+     "net_rr": 1.31,
+     "cost_to_risk_pct": 24.3,
+     "limited_by": "position cap / cash"
     }
    },
    {
@@ -189,105 +157,70 @@
     "msg": "index below its open: longs paused"
    },
    {
-    "time": "11:32",
+    "time": "11:57",
     "kind": "EXPIRED",
-    "symbol": "TCS",
-    "msg": "vwap_reclaim signal from 11:10 is 3 bars old"
+    "symbol": "BHARTIARTL",
+    "msg": "orb signal from 11:35 is 3 bars old"
    },
    {
-    "time": "11:32",
-    "kind": "BLOCK",
-    "symbol": "LT",
-    "msg": "orb: max open positions (2) reached; size is zero: stop too far for the risk budget",
+    "time": "11:57",
+    "kind": "EXPIRED",
+    "symbol": "NTPC",
+    "msg": "vwap_reclaim signal from 10:30 is 16 bars old"
+   },
+   {
+    "time": "13:37",
+    "kind": "INFO",
+    "symbol": "^NSEI",
+    "msg": "index below its open: longs paused"
+   },
+   {
+    "time": "14:17",
+    "kind": "ENTRY",
+    "symbol": "SUNPHARMA",
+    "msg": "orb: buy 13 @ 2093.60, stop 2081.40, target 2125.00, risk 231.06, RS +0.78% (closed 2092.30 above range 2071.10-2091.70 (0.99% wide))",
     "data": {
      "signal": {
-      "entry": 4353.5,
-      "stop": 4307.35,
-      "target": 4491.95,
-      "bar": "11:25"
-     }
+      "entry": 2092.3,
+      "stop": 2081.4,
+      "target": 2125.0,
+      "bar": "14:10"
+     },
+     "fill": 2093.6,
+     "entry_ts": "2026-12-17T14:10:00+05:30",
+     "qty": 13,
+     "position_value": 27216.22,
+     "loss_at_stop": 231.06,
+     "charges_at_stop": 56.81,
+     "net_reward_at_target": 351.81,
+     "net_rr": 1.52,
+     "cost_to_risk_pct": 24.2,
+     "limited_by": "position cap / cash"
     }
-   },
-   {
-    "time": "11:32",
-    "kind": "BLOCK",
-    "symbol": "ADANIPORTS",
-    "msg": "vwap_reclaim: max open positions (2) reached; size is zero: stop too far for the risk budget",
-    "data": {
-     "signal": {
-      "entry": 1830.6,
-      "stop": 1825.5,
-      "target": 1845.9,
-      "bar": "11:25"
-     }
-    }
-   },
-   {
-    "time": "12:02",
-    "kind": "INFO",
-    "symbol": "^NSEI",
-    "msg": "index below its open: longs paused"
-   },
-   {
-    "time": "13:02",
-    "kind": "INFO",
-    "symbol": "^NSEI",
-    "msg": "index below its open: longs paused"
-   },
-   {
-    "time": "14:02",
-    "kind": "INFO",
-    "symbol": "^NSEI",
-    "msg": "index below its open: longs paused"
    },
    {
     "time": "15:17",
     "kind": "EXIT",
     "symbol": "SUNPHARMA",
-    "msg": "square-off 10 @ 2072.65, net +225.46 (+1.00R, charges 54.54)",
+    "msg": "square-off 13 @ 2087.40, net -137.43 (-0.59R, charges 56.83)",
     "data": {
      "trade": {
       "symbol": "SUNPHARMA",
       "strategy": "orb",
-      "qty": 10,
-      "entry_price": 2044.65,
-      "exit_price": 2072.65,
-      "entry_ts": "2026-12-16T10:25:00+05:30",
-      "exit_ts": "2026-12-16T15:17:15.881115+05:30",
+      "qty": 13,
+      "entry_price": 2093.6,
+      "exit_price": 2087.4,
+      "entry_ts": "2026-12-17T14:10:00+05:30",
+      "exit_ts": "2026-12-17T15:17:16.584175+05:30",
       "exit_reason": "square-off",
-      "gross_pnl": 280.0,
-      "charges": 54.54,
-      "net_pnl": 225.46,
-      "planned_risk": 224.34,
-      "r_multiple": 1.005
+      "gross_pnl": -80.6,
+      "charges": 56.83,
+      "net_pnl": -137.43,
+      "planned_risk": 231.06,
+      "r_multiple": -0.595
      },
-     "stop": 2028.85,
-     "target": 2085.45
-    }
-   },
-   {
-    "time": "15:17",
-    "kind": "EXIT",
-    "symbol": "NTPC",
-    "msg": "square-off 72 @ 318.35, net -188.54 (-0.81R, charges 55.34)",
-    "data": {
-     "trade": {
-      "symbol": "NTPC",
-      "strategy": "orb",
-      "qty": 72,
-      "entry_price": 320.2,
-      "exit_price": 318.35,
-      "entry_ts": "2026-12-16T10:35:00+05:30",
-      "exit_ts": "2026-12-16T15:17:15.881115+05:30",
-      "exit_reason": "square-off",
-      "gross_pnl": -133.2,
-      "charges": 55.34,
-      "net_pnl": -188.54,
-      "planned_risk": 234.09,
-      "r_multiple": -0.805
-     },
-     "stop": 317.9,
-     "target": 326.3
+     "stop": 2081.4,
+     "target": 2125.0
     }
    }
   ],
@@ -296,12 +229,10 @@
    "regime-red:09",
    "regime-red:10",
    "regime-red:11",
-   "regime-red:12",
-   "regime-red:13",
-   "regime-red:14"
+   "regime-red:13"
   ],
   "ticks": 72,
-  "last_tick": "2026-12-16T15:27:16.700320+05:30"
+  "last_tick": "2026-12-17T15:27:15.202914+05:30"
  },
  "history": {
   "2026-11-02": {
@@ -423,6 +354,10 @@
   "2026-12-15": {
    "net": 0.0,
    "trades": 0
+  },
+  "2026-12-16": {
+   "net": 36.92,
+   "trades": 2
   }
  }
 }
