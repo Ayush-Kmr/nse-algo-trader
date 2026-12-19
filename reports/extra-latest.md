@@ -6,31 +6,31 @@
 
 | test | side | trades | gross ₹/trade | early net ₹ | late net ₹ | late lower bound | pass |
 |---|---|---|---|---|---|---|---|
-| 5-minute range breakout | long | 7632 | -4.05 | -48.02 | -84.63 | -101.31 | no |
-| 5-minute range breakdown | short | 8029 | -10.64 | -66.70 | -66.72 | -81.10 | no |
-| 15-minute range breakout | long | 6870 | -3.12 | -49.93 | -78.84 | -95.81 | no |
-| 15-minute range breakdown | short | 7186 | -5.33 | -55.91 | -71.64 | -85.67 | no |
+| 5-minute range breakout | long | 7537 | -6.24 | -50.10 | -89.19 | -106.23 | no |
+| 5-minute range breakdown | short | 8157 | -17.91 | -73.58 | -74.71 | -88.67 | no |
+| 15-minute range breakout | long | 6778 | -4.57 | -52.23 | -80.01 | -97.45 | no |
+| 15-minute range breakdown | short | 7305 | -13.48 | -59.44 | -86.97 | -100.48 | no |
 
 ## Groww guide rules, 5-minute bars
 
 | test | side | trades | gross ₹/trade | early net ₹ | late net ₹ | late lower bound | pass |
 |---|---|---|---|---|---|---|---|
-| RSI divergence, buy | long | 2852 | -30.10 | -93.39 | -73.40 | -89.69 | no |
-| RSI divergence, sell | short | 1980 | -64.74 | -123.87 | -113.78 | -139.65 | no |
-| MACD divergence, buy | long | 3578 | -28.61 | -89.32 | -76.55 | -90.44 | no |
-| MACD divergence, sell | short | 2514 | -60.12 | -117.45 | -112.75 | -135.63 | no |
-| 3% gap up, range break | long | 27 | +0.00 | +0.00 | +0.00 | +0.00 | no |
-| 3% gap down, range break | short | 22 | +0.00 | +0.00 | +0.00 | +0.00 | no |
+| RSI divergence, buy | long | 2854 | -21.44 | -81.74 | -68.99 | -86.36 | no |
+| RSI divergence, sell | short | 1957 | -62.80 | -122.84 | -109.98 | -135.74 | no |
+| MACD divergence, buy | long | 3564 | -19.15 | -73.72 | -78.06 | -92.89 | no |
+| MACD divergence, sell | short | 2497 | -59.39 | -121.07 | -100.69 | -123.45 | no |
+| 3% gap up, range break | long | 29 | +0.00 | +0.00 | +0.00 | +0.00 | no |
+| 3% gap down, range break | short | 23 | +0.00 | +0.00 | +0.00 | +0.00 | no |
 
 ## News proxy: big gaps on heavy volume
 
 | test | side | trades | gross ₹/trade | early net ₹ | late net ₹ | late lower bound | pass |
 |---|---|---|---|---|---|---|---|
-| follow the gap | both | 914 | -33.74 | -77.82 | -112.72 | -161.23 | no |
-| fade the gap | both | 914 | -12.09 | -65.06 | -74.08 | -119.56 | no |
+| follow the gap | both | 905 | -32.01 | -76.29 | -110.28 | -159.02 | no |
+| fade the gap | both | 905 | -15.46 | -69.14 | -76.02 | -121.69 | no |
 
 ## Pairs trading
 
 | test | side | trades | gross ₹/trade | early net ₹ | late net ₹ | late lower bound | pass |
 |---|---|---|---|---|---|---|---|
-| same-industry pairs | both | 2273 | -27.65 | -91.39 | -98.87 | -105.89 | no |
+| same-industry pairs | both | 2302 | -28.68 | -91.51 | -100.68 | -107.57 | no |
